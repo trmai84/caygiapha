@@ -101,7 +101,7 @@ export function ConfirmationPage({
 
   return (
     <div className="min-h-dvh bg-[#fdf8ef] text-stone-900">
-      <header className="sticky top-0 z-40 bg-gradient-to-r from-red-950 via-red-900 to-red-950 text-amber-50 px-4 py-4 shadow-md">
+      <header className="safe-area-top sticky top-0 z-40 bg-gradient-to-r from-red-950 via-red-900 to-red-950 text-amber-50 px-4 pb-4 shadow-md">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-between gap-3">
           <a href="/" className="inline-flex items-center gap-1 text-xs font-semibold text-amber-200 hover:text-white">

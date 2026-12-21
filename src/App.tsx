@@ -456,7 +456,7 @@ export function App() {
   // client-side by the store (serverless auth is a later step).
   if (store.role === 'guest') {
     return (
-      <div className="h-dvh w-screen flex flex-col items-center justify-center overflow-hidden bg-[#f7ead0] text-stone-900 px-4">
+      <div className="safe-area-page-top h-dvh w-screen flex flex-col items-center justify-center overflow-hidden bg-[#f7ead0] text-stone-900 px-4">
         <div className="relative w-full max-w-xl">
           <img
             src="/images/ui-title-banner.png"
@@ -558,8 +558,8 @@ export function App() {
     <div className="h-dvh w-screen flex flex-col overflow-hidden bg-[#fdf8ef] text-stone-900">
       {/* Top Heritage Header */}
       <header
-        className={`sticky top-0 bg-gradient-to-r from-red-950 via-red-900 to-red-950 text-amber-50 border-b-2 border-amber-500/60 px-3 sm:px-5 shadow-md shrink-0 z-30 ${
-          headerCollapsed ? 'py-1.5' : 'py-2 sm:py-2.5'
+        className={`safe-area-top sticky top-0 bg-gradient-to-r from-red-950 via-red-900 to-red-950 text-amber-50 border-b-2 border-amber-500/60 px-3 sm:px-5 shadow-md shrink-0 z-30 ${
+          headerCollapsed ? 'pb-1.5' : 'pb-2 sm:pb-2.5'
         }`}
       >
         <div className="flex flex-wrap items-center justify-between gap-2.5">
